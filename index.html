@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KICKS — Beyond Ordinary</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="navbar glass">
+    <a href="#" class="logo">KICKS<span>.</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Collection</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="cart-btn" onclick="toggleCart()">🛒 Cart <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <span class="tag">✦ THE NEW GENERATION OF FOOTWEAR</span>
+        <h1>STEP INTO<br><span>YOUR</span> OWN<br>WORLD.</h1>
+        <p>More than sneakers. A statement of identity, creativity and confidence.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="primary-btn">Explore Collection ↗</a>
+          <span class="limited">NEW SEASON / 2027</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1100" alt="Featured red sneaker">
+        <div class="floating-card glass">
+          <span>FEATURED DROP</span>
+          <h3>Air Max Edition</h3>
+          <p>Designed to stand out.</p>
+        </div>
+      </div>
+      <div class="hero-number">01 / 04</div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-top">
+        <div>
+          <span class="tag">CURATED FOR YOU</span>
+          <h2>THE COLLECTION<span>.</span></h2>
+        </div>
+        <input type="text" id="search" placeholder="Search sneakers..." oninput="renderProducts()">
+      </div>
+      <div class="filters">
+        <button class="active" onclick="filterProducts('All', this)">All</button>
+        <button onclick="filterProducts('Running', this)">Running</button>
+        <button onclick="filterProducts('Lifestyle', this)">Lifestyle</button>
+        <button onclick="filterProducts('Basketball', this)">Basketball</button>
+      </div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="promo glass" id="about">
+      <div>
+        <span class="tag">NOT JUST FOOTWEAR</span>
+        <h2>MAKE EVERY<br>STEP COUNT.</h2>
+        <p>Your style tells your story. Find the pair that speaks your language.</p>
+        <a href="#shop" class="primary-btn">Find Your Pair ↗</a>
+      </div>
+      <div class="promo-image">
+        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=900" alt="Premium sneaker">
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-panel glass" id="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button onclick="toggleCart()">✕</button>
+    </div>
+    <div id="cart-items"></div>
+    <h3 id="cart-total">Total: ₦0</h3>
+  </div>
+
+  <footer>
+    <a href="#" class="logo">KICKS<span>.</span></a>
+    <p>BEYOND ORDINARY. © 2027</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
