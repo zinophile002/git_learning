@@ -13,3 +13,4 @@ def calc(a,b,operators):
        print("invalid")
 result=(calc(2,3,"+"))
 print(result)
+print("hi")
